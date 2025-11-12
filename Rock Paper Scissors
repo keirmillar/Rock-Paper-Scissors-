@@ -1,6 +1,5 @@
 # rock_paper_scissors.py
 # Simple Rock, Paper, Scissors game in Python
-# Made to test uploading code to GitHub
 
 import random
 
